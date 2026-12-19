@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Kaiboard</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #121419;
+      --card: #181a20;
+      --border: #2b2f3a;
+      --text: #f4f6fa;
+      --muted: #94a3b8;
+      --accent: #4f7cff;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f1f5f9;
+        --card: #ffffff;
+        --border: #e2e8f0;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #2563eb;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 2rem 1rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+    }
+    h1 { margin-top: 0; font-size: 1.9rem; }
+    h2 { margin-top: 1.75rem; font-size: 1.2rem; color: var(--accent); }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 1.5rem; }
+    .lang-switch {
+      display: inline-flex;
+      gap: 0.5rem;
+      margin-bottom: 1.25rem;
+    }
+    .lang-switch a {
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.85rem;
+    }
+    .lang-switch a:hover { border-color: var(--accent); }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 2.5rem 0; }
+    code {
+      background: rgba(148, 163, 184, 0.16);
+      padding: 0.1rem 0.35rem;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="lang-switch" aria-label="Language">
+      <a href="#en">English</a>
+      <a href="#es">Español</a>
+    </nav>
+
+    <section id="en">
+      <h1>Privacy Policy — Kaiboard</h1>
+      <p class="meta">
+        Last updated: December 19, 2026 &bull; Developer: Halfam<br />
+        Packages: <code>es.halfam.kaiboard.android</code> / <code>es.halfam.kaiboard.ios</code>
+      </p>
+
+      <p>
+        Kaiboard is an offline, privacy-first custom keyboard.
+        <strong>We do not collect, store, transmit, or share any personal data or keystrokes.</strong>
+      </p>
+
+      <h2>1. No Internet Access &amp; No Data Collection</h2>
+      <ul>
+        <li>On Android, Kaiboard <strong>does not request the <code>INTERNET</code> permission</strong>. It cannot send data over the network.</li>
+        <li>On iOS, Kaiboard sets <code>RequestsOpenAccess</code> to <code>false</code>.</li>
+        <li>No analytics, no crash-reporting SDKs, no trackers, and no advertising SDKs.</li>
+      </ul>
+
+      <h2>2. Keystrokes &amp; Sensitive Fields</h2>
+      <ul>
+        <li>Characters you type are sent directly to the active text field through standard OS APIs (<code>InputConnection</code> on Android, <code>UITextDocumentProxy</code> on iOS).</li>
+        <li>Kaiboard does not log, record, or build a history or dictionary of what you type.</li>
+        <li>On Android, Kaiboard automatically enables <strong>Secure Mode</strong> in password, PIN, and private/incognito fields (<code>IME_FLAG_NO_PERSONALIZED_LEARNING</code>), forcing full cryptographically secure randomization (<code>SecureRandom</code>) and hiding per-letter color identifiers.</li>
+      </ul>
+
+      <h2>3. Clipboard (Android)</h2>
+      <ul>
+        <li>Recent clipboard items are kept strictly in <strong>RAM (memory)</strong> only.</li>
+        <li>They are never written to disk, never transmitted, and are cleared when the service stops or when you tap <strong>Clear</strong>.</li>
+        <li>Items flagged by Android as sensitive (<code>EXTRA_IS_SENSITIVE</code>) are masked in the UI.</li>
+      </ul>
+
+      <h2>4. Local Preferences</h2>
+      <p>
+        Your settings (randomization mode, shuffle pattern, theme, per-letter colors, number row, and accessibility toggles)
+        are stored locally on your device via <code>SharedPreferences</code> (<code>MODE_PRIVATE</code>, <code>allowBackup="false"</code>)
+        on Android and <code>UserDefaults</code> on iOS. Uninstalling the app removes all local preferences.
+      </p>
+
+      <h2>5. Voice Typing (Android)</h2>
+      <p>
+        The microphone button hands control over to your device's enabled system voice typing keyboard (e.g., Google Voice Typing).
+        Kaiboard does not request microphone permission and does not process audio.
+      </p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>Kaiboard does not collect personal information from anyone, including children.</p>
+
+      <h2>7. Contact</h2>
+      <p>For questions about this policy, contact Halfam through the support email listed on the Google Play / App Store page.</p>
+    </section>
+
+    <hr />
+
+    <section id="es">
+      <h1>Política de Privacidad — Kaiboard</h1>
+      <p class="meta">
+        Última actualización: 19 de diciembre de 2026 &bull; Desarrollador: Halfam<br />
+        Paquetes: <code>es.halfam.kaiboard.android</code> / <code>es.halfam.kaiboard.ios</code>
+      </p>
+
+      <p>
+        Kaiboard es un teclado personalizado offline orientado a la privacidad.
+        <strong>No recopilamos, almacenamos, transmitimos ni compartimos ningún dato personal ni ninguna pulsación.</strong>
+      </p>
+
+      <h2>1. Sin acceso a Internet y sin recopilación de datos</h2>
+      <ul>
+        <li>En Android, Kaiboard <strong>no solicita el permiso <code>INTERNET</code></strong>. Es técnicamente incapaz de enviar datos por red.</li>
+        <li>En iOS, Kaiboard mantiene <code>RequestsOpenAccess</code> en <code>false</code>.</li>
+        <li>No incluye analíticas, rastreadores, SDKs de reporte de fallos ni publicidad.</li>
+      </ul>
+
+      <h2>2. Pulsaciones y campos sensibles</h2>
+      <ul>
+        <li>Los caracteres que escribís se envían directamente al campo de texto activo mediante las APIs estándar del sistema (<code>InputConnection</code> en Android, <code>UITextDocumentProxy</code> en iOS).</li>
+        <li>Kaiboard no registra ni guarda historial de escritura.</li>
+        <li>En Android, activa automáticamente el <strong>Modo seguro</strong> en campos de contraseña, PIN e incógnito (<code>IME_FLAG_NO_PERSONALIZED_LEARNING</code>), forzando mezcla aleatoria criptográficamente segura (<code>SecureRandom</code>) y ocultando los colores por letra.</li>
+      </ul>
+
+      <h2>3. Portapapeles (Android)</h2>
+      <ul>
+        <li>El panel de portapapeles mantiene los recortes recientes únicamente en <strong>memoria RAM</strong>.</li>
+        <li>Nunca se guarda en disco, se vacía al detener el servicio o al tocar <strong>Limpiar</strong>, y enmascara elementos marcados como sensibles (<code>EXTRA_IS_SENSITIVE</code>).</li>
+      </ul>
+
+      <h2>4. Preferencias locales</h2>
+      <p>
+        La configuración (modo, patrón, tema, colores por letra, fila numérica y accesibilidad) se guarda localmente en tu dispositivo
+        con <code>SharedPreferences</code> (<code>MODE_PRIVATE</code>, <code>allowBackup="false"</code>) en Android y <code>UserDefaults</code> en iOS.
+        Al desinstalar la app se eliminan todos los datos locales.
+      </p>
+
+      <h2>5. Dictado por voz (Android)</h2>
+      <p>
+        El botón de micrófono delega directamente al teclado de voz del sistema habilitado (por ejemplo, dictado por voz de Google).
+        Kaiboard no solicita permiso de micrófono ni procesa audio.
+      </p>
+
+      <h2>6. Privacidad de menores</h2>
+      <p>Kaiboard no recopila información personal de ninguna persona, incluidos menores de edad.</p>
+
+      <h2>7. Contacto</h2>
+      <p>Para consultas sobre esta política, contactá a Halfam a través del correo de soporte publicado en Google Play / App Store.</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,34 @@
+name: RandomKey
+options:
+  bundleIdPrefix: es.halfam.kaiboard
+  deploymentTarget:
+    iOS: "15.0"
+
+targets:
+  RandomKeyHost:
+    type: application
+    platform: iOS
+    sources:
+      - RandomKeyHost
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: es.halfam.kaiboard.ios
+        INFOPLIST_FILE: RandomKeyHost/Info.plist
+    dependencies:
+      - target: RandomKeyKeyboard
+      - framework: ../shared/build/XCFrameworks/debug/RandomKeyShared.xcframework
+        embed: false
+
+  RandomKeyKeyboard:
+    type: app-extension
+    platform: iOS
+    sources:
+      - RandomKeyKeyboard
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: es.halfam.kaiboard.ios.keyboard
+        INFOPLIST_FILE: RandomKeyKeyboard/Info.plist
+        SKIP_INSTALL: YES
+    dependencies:
+      - framework: ../shared/build/XCFrameworks/debug/RandomKeyShared.xcframework
+        embed: false

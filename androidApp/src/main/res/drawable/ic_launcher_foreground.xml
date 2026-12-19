@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Keycap outer shadow / base bevel -->
+    <path
+        android:fillColor="#0E1015"
+        android:pathData="M34,28h40c4.42,0 8,3.58 8,8v40c0,4.42 -3.58,8 -8,8H34c-4.42,0 -8,-3.58 -8,-8V36c0,-4.42 3.58,-8 8,-8z" />
+
+    <!-- Keycap raised skirt -->
+    <path
+        android:fillColor="#262B38"
+        android:pathData="M34,25h40c4.42,0 8,3.58 8,8v38c0,4.42 -3.58,8 -8,8H34c-4.42,0 -8,-3.58 -8,-8V33c0,-4.42 3.58,-8 8,-8z" />
+
+    <!-- Keycap top surface -->
+    <path
+        android:fillColor="#1D212B"
+        android:pathData="M35,29h38c3.31,0 6,2.69 6,6v30c0,3.31 -2.69,6 -6,6H35c-3.31,0 -6,-2.69 -6,-6V35c0,-3.31 2.69,-6 6,-6z" />
+
+    <!-- Subtle top highlight rim -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#3A4254"
+        android:strokeWidth="1.2"
+        android:pathData="M35,29h38c3.31,0 6,2.69 6,6v30c0,3.31 -2.69,6 -6,6H35c-3.31,0 -6,-2.69 -6,-6V35c0,-3.31 2.69,-6 6,-6z" />
+
+    <!-- Mini randomized key grid motif (3x2 layout) -->
+    <!-- Top-left key (accent blue) -->
+    <path
+        android:fillColor="#4F7CFF"
+        android:pathData="M36,36h8c1.1,0 2,0.9 2,2v8c0,1.1 -0.9,2 -2,2h-8c-1.1,0 -2,-0.9 -2,-2v-8c0,-1.1 0.9,-2 2,-2z" />
+    <!-- Top-center key (muted slate) -->
+    <path
+        android:fillColor="#343B4D"
+        android:pathData="M50,36h8c1.1,0 2,0.9 2,2v8c0,1.1 -0.9,2 -2,2h-8c-1.1,0 -2,-0.9 -2,-2v-8c0,-1.1 0.9,-2 2,-2z" />
+    <!-- Top-right key (soft blue) -->
+    <path
+        android:fillColor="#7FA0FF"
+        android:pathData="M64,36h8c1.1,0 2,0.9 2,2v8c0,1.1 -0.9,2 -2,2h-8c-1.1,0 -2,-0.9 -2,-2v-8c0,-1.1 0.9,-2 2,-2z" />
+
+    <!-- Bottom-left key (muted slate) -->
+    <path
+        android:fillColor="#343B4D"
+        android:pathData="M36,52h8c1.1,0 2,0.9 2,2v8c0,1.1 -0.9,2 -2,2h-8c-1.1,0 -2,-0.9 -2,-2v-8c0,-1.1 0.9,-2 2,-2z" />
+    <!-- Bottom-center key (accent blue) -->
+    <path
+        android:fillColor="#4F7CFF"
+        android:pathData="M50,52h8c1.1,0 2,0.9 2,2v8c0,1.1 -0.9,2 -2,2h-8c-1.1,0 -2,-0.9 -2,-2v-8c0,-1.1 0.9,-2 2,-2z" />
+    <!-- Bottom-right key (muted slate) -->
+    <path
+        android:fillColor="#343B4D"
+        android:pathData="M64,52h8c1.1,0 2,0.9 2,2v8c0,1.1 -0.9,2 -2,2h-8c-1.1,0 -2,-0.9 -2,-2v-8c0,-1.1 0.9,-2 2,-2z" />
+
+    <!-- Accent shuffle stroke crossing the grid -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M39,42 C45,42 52,58 67,58" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M64.5,54.8 L68.2,58 L64.5,61.2" />
+
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#9BB4FF"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M39,58 C45,58 52,42 67,42" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#9BB4FF"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M64.5,38.8 L68.2,42 L64.5,45.2" />
+
+    <!-- Bottom tactile keycap bar accent -->
+    <path
+        android:fillColor="#4F7CFF"
+        android:pathData="M45,73.5h18c0.83,0 1.5,0.67 1.5,1.5s-0.67,1.5 -1.5,1.5H45c-0.83,0 -1.5,-0.67 -1.5,-1.5s0.67,-1.5 1.5,-1.5z" />
+</vector>

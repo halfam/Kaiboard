@@ -1,0 +1,14 @@
+.gradle/
+build/
+**/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+iosApp/*.xcodeproj/
+iosApp/Pods/
+keystore.properties
+*.jks
+*.keystore
+.kotlin/
+androidApp/release/

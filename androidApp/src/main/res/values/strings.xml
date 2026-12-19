@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kaiboard</string>
+    <string name="ime_name">Kaiboard</string>
+    <string name="ime_subtype_label">Kaiboard Layout</string>
+    <string name="setup_title">Kaiboard</string>
+    <string name="setup_subtitle">Shuffles letters, numbers, and symbols every time the keyboard opens while keeping control keys fixed.</string>
+    <string name="btn_enable_keyboard">1. Enable Kaiboard</string>
+    <string name="btn_select_keyboard">2. Select Kaiboard</string>
+    <string name="test_input_hint">Tap here to test — close and reopen to reshuffle</string>
+
+    <!-- Main settings tabs -->
+    <string name="tab_setup">Setup</string>
+    <string name="tab_shuffle">Shuffle</string>
+    <string name="tab_colors">Colors</string>
+    <string name="tab_access">Access</string>
+    <string name="cd_tab_panel">%1$s panel</string>
+    <string name="cd_tab_panel_selected">%1$s panel, selected</string>
+
+    <!-- Setup panel -->
+    <string name="section_keyboard_setup">Keyboard Setup</string>
+    <string name="setup_description">Enable Kaiboard in system settings, then switch to it as your active keyboard. Tap the test box above anytime to try changes.</string>
+    <string name="section_quick_tips">Quick Tips</string>
+    <string name="quick_tips_body">• Long-press vowels, n, c, ?, ! for accents\n• Swipe horizontally on Space to move cursor\n• Swipe left on ⌫ to delete the previous word\n• Secure Mode turns on automatically in password/PIN fields</string>
+
+    <!-- Shuffle panel -->
+    <string name="section_randomization_behavior">Randomization Behavior</string>
+    <string name="switch_randomize_keyboard">Randomize keyboard</string>
+    <string name="switch_auto_shuffle">Auto-shuffle on keyboard open</string>
+    <string name="switch_show_number_row">Show number row (1–0)</string>
+    <string name="section_shuffle_pattern">Shuffle Pattern</string>
+
+    <!-- Colors panel -->
+    <string name="section_key_color_theme">Key Color Theme</string>
+    <string name="section_per_letter_colors">Per-Letter Colors</string>
+
+    <!-- Accessibility panel -->
+    <string name="section_accessibility">Accessibility</string>
+    <string name="accessibility_description">Adjust visual contrast, key target size, and tactile feedback. All keys also provide TalkBack semantic labels.</string>
+    <string name="switch_high_contrast">High contrast keys &amp; borders</string>
+    <string name="switch_large_text">Large keys &amp; text</string>
+    <string name="switch_haptic_feedback">Haptic feedback on key press</string>
+
+    <!-- Letter color studio -->
+    <string name="color_studio_hint">Tap any letter to customize its color across shuffles</string>
+    <string name="color_studio_palette_title">Extended Palette (36 colors)</string>
+    <string name="color_status_custom">Custom</string>
+    <string name="color_status_theme_default">Theme default</string>
+    <string name="color_studio_preview_header">Letter \'%1$s\' (%2$s)</string>
+    <string name="cd_letter_chip_selected">Letter %1$s, selected</string>
+    <string name="cd_letter_chip_unselected">Letter %1$s, tap to customize color</string>
+    <string name="color_input_hint">#RRGGBB, #AARRGGBB, rgb(...), hsl(...)</string>
+    <string name="btn_apply">Apply</string>
+    <string name="color_invalid_format" formatted="false">Invalid format. Try #3B82F6, #CC3B82F6, rgb(59,130,246) or hsl(217,91%,60%)</string>
+    <string name="cd_color_swatch">Color %1$s</string>
+    <string name="cd_color_swatch_selected">Color %1$s, selected</string>
+    <string name="btn_reset_letter">Reset Letter</string>
+    <string name="btn_reset_all">Reset All</string>
+
+    <!-- IME toolbar -->
+    <string name="toolbar_shuffle_secure">🔀 Shuffle</string>
+    <string name="cd_shuffle_layout">Shuffle keyboard layout</string>
+    <string name="announce_keyboard_shuffled">Keyboard shuffled</string>
+    <string name="toolbar_secure_auto">🔒 Secure Mode (Auto)</string>
+    <string name="toolbar_secure_manual">🔒 Secure Mode — Tap to Exit</string>
+    <string name="cd_secure_auto">Secure Mode active automatically for sensitive field</string>
+    <string name="cd_secure_manual">Secure Mode active, double tap to exit</string>
+    <string name="announce_exited_secure_mode">Exited Secure Mode</string>
+    <string name="mode_off">Off</string>
+    <string name="mode_auto">Auto</string>
+    <string name="mode_manual">Manual</string>
+    <string name="mode_off_desc">Off, standard QWERTY</string>
+    <string name="mode_auto_desc">Auto shuffle</string>
+    <string name="mode_manual_desc">Manual shuffle</string>
+    <string name="cd_randomization_mode">Randomization mode: %1$s</string>
+    <string name="announce_randomization_mode">Randomization mode: %1$s</string>
+    <string name="pattern_standard_qwerty">Standard QWERTY</string>
+    <string name="pattern_full_random">Full Random</string>
+    <string name="pattern_full_random_short">Full</string>
+    <string name="pattern_within_rows">Within Rows</string>
+    <string name="pattern_within_rows_short">Rows</string>
+    <string name="pattern_vowels_only">Vowels Only</string>
+    <string name="pattern_vowels_only_short">Vowels</string>
+    <string name="pattern_mirrored">Mirrored</string>
+    <string name="pattern_mirrored_short">Mirror</string>
+    <string name="pattern_standard_qwerty_short">QWERTY</string>
+    <string name="cd_shuffle_pattern">Shuffle pattern: %1$s</string>
+    <string name="announce_pattern">Pattern: %1$s</string>
+    <string name="cd_change_theme">Change color theme, current: %1$s</string>
+    <string name="announce_theme">Theme: %1$s</string>
+    <string name="cd_close_clipboard">Close clipboard</string>
+    <string name="cd_open_clipboard">Open clipboard</string>
+    <string name="announce_clipboard_opened">Clipboard opened</string>
+    <string name="announce_keyboard_restored">Keyboard restored</string>
+    <string name="cd_voice_typing">Switch to voice typing</string>
+    <string name="cd_enable_secure_mode">Enable Secure Mode</string>
+    <string name="announce_secure_mode_enabled">Secure Mode enabled</string>
+
+    <!-- IME clipboard panel -->
+    <string name="clipboard_back_label">← Keyboard</string>
+    <string name="cd_return_to_keyboard">Return to keyboard</string>
+    <string name="clipboard_title">Clipboard (RAM only)</string>
+    <string name="clipboard_clear">Clear</string>
+    <string name="cd_clear_clipboard">Clear clipboard history</string>
+    <string name="announce_clipboard_cleared">Clipboard cleared</string>
+    <string name="clipboard_empty">Clipboard is empty — copy text anywhere to paste it here</string>
+    <string name="cd_clipboard_sensitive">Sensitive clipboard item, double tap to paste</string>
+    <string name="cd_clipboard_paste">Paste %1$s</string>
+
+    <!-- Language selector -->
+    <string name="section_language">Language</string>
+    <string name="language_system">System</string>
+    <string name="language_english">English</string>
+    <string name="language_spanish">Español</string>
+
+    <!-- IME accessibility roles -->
+    <string name="a11y_role_control_key">Control key</string>
+    <string name="a11y_role_key">Key</string>
+</resources>

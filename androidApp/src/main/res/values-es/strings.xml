@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kaiboard</string>
+    <string name="ime_name">Kaiboard</string>
+    <string name="ime_subtype_label">Diseño Kaiboard</string>
+    <string name="setup_title">Kaiboard</string>
+    <string name="setup_subtitle">Mezcla letras, números y símbolos cada vez que se abre el teclado mientras mantiene fijas las teclas de control.</string>
+    <string name="btn_enable_keyboard">1. Activar Kaiboard</string>
+    <string name="btn_select_keyboard">2. Seleccionar Kaiboard</string>
+    <string name="test_input_hint">Toca aquí para probar — cierra y vuelve a abrir para remezclar</string>
+
+    <!-- Main settings tabs -->
+    <string name="tab_setup">Config.</string>
+    <string name="tab_shuffle">Mezcla</string>
+    <string name="tab_colors">Colores</string>
+    <string name="tab_access">Acceso</string>
+    <string name="cd_tab_panel">Panel %1$s</string>
+    <string name="cd_tab_panel_selected">Panel %1$s, seleccionado</string>
+
+    <!-- Setup panel -->
+    <string name="section_keyboard_setup">Configuración del teclado</string>
+    <string name="setup_description">Activa Kaiboard en los ajustes del sistema y luego selecciónalo como tu teclado activo. Toca el campo de prueba de arriba en cualquier momento para probar los cambios.</string>
+    <string name="section_quick_tips">Consejos rápidos</string>
+    <string name="quick_tips_body">• Mantén presionadas vocales, n, c, ?, ! para acentos\n• Desliza horizontalmente en Espacio para mover el cursor\n• Desliza a la izquierda en ⌫ para borrar la palabra anterior\n• El Modo seguro se activa automáticamente en campos de contraseña/PIN</string>
+
+    <!-- Shuffle panel -->
+    <string name="section_randomization_behavior">Comportamiento de aleatorización</string>
+    <string name="switch_randomize_keyboard">Aleatorizar teclado</string>
+    <string name="switch_auto_shuffle">Mezclar automáticamente al abrir</string>
+    <string name="switch_show_number_row">Mostrar fila numérica (1–0)</string>
+    <string name="section_shuffle_pattern">Patrón de mezcla</string>
+
+    <!-- Colors panel -->
+    <string name="section_key_color_theme">Tema de color de teclas</string>
+    <string name="section_per_letter_colors">Colores por letra</string>
+
+    <!-- Accessibility panel -->
+    <string name="section_accessibility">Accesibilidad</string>
+    <string name="accessibility_description">Ajusta el contraste visual, el tamaño de las teclas y la vibración. Todas las teclas también ofrecen etiquetas semánticas para TalkBack.</string>
+    <string name="switch_high_contrast">Teclas y bordes de alto contraste</string>
+    <string name="switch_large_text">Teclas y texto grandes</string>
+    <string name="switch_haptic_feedback">Vibración al presionar teclas</string>
+
+    <!-- Letter color studio -->
+    <string name="color_studio_hint">Toca cualquier letra para personalizar su color en cada mezcla</string>
+    <string name="color_studio_palette_title">Paleta extendida (36 colores)</string>
+    <string name="color_status_custom">Personalizado</string>
+    <string name="color_status_theme_default">Por defecto del tema</string>
+    <string name="color_studio_preview_header">Letra \'%1$s\' (%2$s)</string>
+    <string name="cd_letter_chip_selected">Letra %1$s, seleccionada</string>
+    <string name="cd_letter_chip_unselected">Letra %1$s, toca para personalizar el color</string>
+    <string name="color_input_hint">#RRGGBB, #AARRGGBB, rgb(...), hsl(...)</string>
+    <string name="btn_apply">Aplicar</string>
+    <string name="color_invalid_format" formatted="false">Formato inválido. Prueba #3B82F6, #CC3B82F6, rgb(59,130,246) o hsl(217,91%,60%)</string>
+    <string name="cd_color_swatch">Color %1$s</string>
+    <string name="cd_color_swatch_selected">Color %1$s, seleccionado</string>
+    <string name="btn_reset_letter">Restablecer letra</string>
+    <string name="btn_reset_all">Restablecer todo</string>
+
+    <!-- IME toolbar -->
+    <string name="toolbar_shuffle_secure">🔀 Mezclar</string>
+    <string name="cd_shuffle_layout">Mezclar distribución del teclado</string>
+    <string name="announce_keyboard_shuffled">Teclado mezclado</string>
+    <string name="toolbar_secure_auto">🔒 Modo seguro (Auto)</string>
+    <string name="toolbar_secure_manual">🔒 Modo seguro — Toca para salir</string>
+    <string name="cd_secure_auto">Modo seguro activo automáticamente para campo sensible</string>
+    <string name="cd_secure_manual">Modo seguro activo, toca dos veces para salir</string>
+    <string name="announce_exited_secure_mode">Modo seguro desactivado</string>
+    <string name="mode_off">Des.</string>
+    <string name="mode_auto">Auto</string>
+    <string name="mode_manual">Manual</string>
+    <string name="mode_off_desc">Desactivado, QWERTY estándar</string>
+    <string name="mode_auto_desc">Mezcla automática</string>
+    <string name="mode_manual_desc">Mezcla manual</string>
+    <string name="cd_randomization_mode">Modo de aleatorización: %1$s</string>
+    <string name="announce_randomization_mode">Modo de aleatorización: %1$s</string>
+    <string name="pattern_standard_qwerty">QWERTY estándar</string>
+    <string name="pattern_full_random">Totalmente aleatorio</string>
+    <string name="pattern_full_random_short">Total</string>
+    <string name="pattern_within_rows">Dentro de cada fila</string>
+    <string name="pattern_within_rows_short">Filas</string>
+    <string name="pattern_vowels_only">Solo vocales</string>
+    <string name="pattern_vowels_only_short">Vocales</string>
+    <string name="pattern_mirrored">En espejo</string>
+    <string name="pattern_mirrored_short">Espejo</string>
+    <string name="pattern_standard_qwerty_short">QWERTY</string>
+    <string name="cd_shuffle_pattern">Patrón de mezcla: %1$s</string>
+    <string name="announce_pattern">Patrón: %1$s</string>
+    <string name="cd_change_theme">Cambiar tema de color, actual: %1$s</string>
+    <string name="announce_theme">Tema: %1$s</string>
+    <string name="cd_close_clipboard">Cerrar portapapeles</string>
+    <string name="cd_open_clipboard">Abrir portapapeles</string>
+    <string name="announce_clipboard_opened">Portapapeles abierto</string>
+    <string name="announce_keyboard_restored">Teclado restaurado</string>
+    <string name="cd_voice_typing">Cambiar a dictado por voz</string>
+    <string name="cd_enable_secure_mode">Activar Modo seguro</string>
+    <string name="announce_secure_mode_enabled">Modo seguro activado</string>
+
+    <!-- IME clipboard panel -->
+    <string name="clipboard_back_label">← Teclado</string>
+    <string name="cd_return_to_keyboard">Volver al teclado</string>
+    <string name="clipboard_title">Portapapeles (solo RAM)</string>
+    <string name="clipboard_clear">Limpiar</string>
+    <string name="cd_clear_clipboard">Limpiar historial del portapapeles</string>
+    <string name="announce_clipboard_cleared">Portapapeles limpio</string>
+    <string name="clipboard_empty">El portapapeles está vacío — copia texto en cualquier lugar para pegarlo aquí</string>
+    <string name="cd_clipboard_sensitive">Elemento sensible del portapapeles, toca dos veces para pegar</string>
+    <string name="cd_clipboard_paste">Pegar %1$s</string>
+
+    <!-- Language selector -->
+    <string name="section_language">Idioma</string>
+    <string name="language_system">Sistema</string>
+    <string name="language_english">English</string>
+    <string name="language_spanish">Español</string>
+
+    <!-- IME accessibility roles -->
+    <string name="a11y_role_control_key">Tecla de control</string>
+    <string name="a11y_role_key">Tecla</string>
+</resources>
